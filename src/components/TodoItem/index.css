@@ -1,0 +1,17 @@
+.todo-con {
+  display: flex;
+  flex-direction: column;
+}
+.todo-descript {
+  color: #000000;
+  font-family: 'Roboto';
+  font-size: 24px;
+}
+.delete-button {
+  background-color: #ffffff;
+  color: #ff8542;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 24px;
+  border-color: #ff0b37;
+}
